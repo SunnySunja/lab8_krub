@@ -2,7 +2,19 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+if(x>='A' && x<='Z'){
+		char y;
+    y=x-1;
+	if(y== '@'){
+		y='Z';
+	}
+    return y;}
+	else 
+	{
+	    char y;
+		y = '0';
+		return y ;
+	}
 }
 
 int main(){
